@@ -130,9 +130,7 @@ Python-Practical/
 ### 2. Clone the Repository
 
 ```bash
-git clone [https://github.com/ritikksingh234/Python-Practical.git
-```](https://github.com/naitikpandey008-maker/Python-Practical-Naitik-Kumar-RU-25-10861.git)
-
+git clone YOUR_LINK
 ### 3. Open the Project
 
 Open the cloned `Python-Practical` folder in Visual Studio Code.
@@ -178,8 +176,6 @@ This repository contains ten selected Python practical programs, with two questi
 
 **Submitted By:** Naitik Kumar  
 **Roll Number:** RU-25-10861  
-**GitHub Repository:** (https://github.com/naitikpandey008-maker/Python-Practical-Naitik-Kumar-RU-25-10861.git)
-
 ---
 
 *Python Programming Practical Assignment – 2026*
