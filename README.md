@@ -130,8 +130,8 @@ Python-Practical/
 ### 2. Clone the Repository
 
 ```bash
-git clone https://github.com/ritikksingh234/Python-Practical.git
-```
+git clone [https://github.com/ritikksingh234/Python-Practical.git
+```](https://github.com/naitikpandey008-maker/Python-Practical-Naitik-Kumar-RU-25-10861.git)
 
 ### 3. Open the Project
 
@@ -178,7 +178,7 @@ This repository contains ten selected Python practical programs, with two questi
 
 **Submitted By:** Naitik Kumar  
 **Roll Number:** RU-25-10861  
-**GitHub Repository:** https://github.com/ritikksingh234/Python-Practical
+**GitHub Repository:** [https://github.com/ritikksingh234/Python-Practical](https://github.com/naitikpandey008-maker/Python-Practical-Naitik-Kumar-RU-25-10861.git)
 
 ---
 
